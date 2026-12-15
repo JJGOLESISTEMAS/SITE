@@ -26,6 +26,43 @@
     <link href="assets/css/jquery.fancybox.css" rel="stylesheet">
     <link href="assets/css/style.css" rel="stylesheet">
 
+    <style>
+        /* Alineación uniforme de las tarjetas de documentos */
+        .documentos-politicas {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .documentos-politicas > [class*="col-"] {
+            display: flex;
+            margin-bottom: 30px;
+        }
+
+        .documentos-politicas .document-card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            height: 100%;
+            text-align: center;
+        }
+
+        .documentos-politicas .document-card p {
+            flex-grow: 1;
+        }
+
+        .documentos-politicas .document-card .btn-pdf {
+            margin-top: 15px;
+        }
+
+        @media (max-width: 767px) {
+            .documentos-politicas > [class*="col-"] {
+                width: 100%;
+            }
+        }
+    </style>
+
+
     <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
     <!--[if lt IE 9]>
     <script src="https://oss.maxcdn.com/html5shiv/3.7.3/html5shiv.min.js"></script>
@@ -518,35 +555,32 @@
 
 
                     </div>
+                    <!-- DOCUMENTO 8: COMPRAS SOSTENIBLES -->
+                    <div class="col-lg-3 col-md-6 col-sm-12">
 
-
-                    <div class="document-card">
-
+                        <div class="document-card">
 
                             <img src="img/pdfDD.png" alt="PDF">
-
 
                             <h4>
                                 DECLARACIÓN DE LA POLÍTICA DE
                                 COMPRAS SOSTENIBLES
                             </h4>
 
-
                             <p>
-                               
+                                Compromiso con las prácticas de compra
+                                responsables, sostenibles y éticas.
                             </p>
-
-
 
                             <button class="btn-pdf"
                                 onclick="abrirPDF('documents/NUEVAS/COM-POL-MX-004_POLITICA_DE_COMPRAS_SOSTENIBLES.pdf')">
-
                                 Ver documento
-
                             </button>
 
-
                         </div>
+
+                    </div>
+
 
 
                     </div>
